@@ -10,5 +10,6 @@ void output_ethernet(void);
 void output_wifi(void);
 void output_volume(void);
 void output_date(void);
+void output_disk(void);
 
 #endif
