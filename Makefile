@@ -14,7 +14,8 @@ SRCS = dwlstatus.c \
        modules/cpu_usage.c \
        modules/ethernet_ssid.c \
        modules/mem_usage.c \
-       modules/volume.c
+       modules/volume.c \
+	   modules/disk_usage.c
 
 OBJS = $(SRCS:.c=.o)
 
